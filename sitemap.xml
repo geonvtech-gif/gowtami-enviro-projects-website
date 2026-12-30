@@ -1,37 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://gowtamienviroprojects.com/</loc>
   </url>
-
   <url>
-    <loc>https://gowtamienviroprojects.com/about.html</loc>
+    <loc>https://gowtamienviroprojects.com/about</loc>
   </url>
-
   <url>
-    <loc>https://gowtamienviroprojects.com/services.html</loc>
+    <loc>https://gowtamienviroprojects.com/services</loc>
   </url>
-
   <url>
-    <loc>https://gowtamienviroprojects.com/etp.html</loc>
+    <loc>https://gowtamienviroprojects.com/etp</loc>
   </url>
-
   <url>
-    <loc>https://gowtamienviroprojects.com/stp.html</loc>
+    <loc>https://gowtamienviroprojects.com/stp</loc>
   </url>
-
   <url>
-    <loc>https://gowtamienviroprojects.com/technologies.html</loc>
+    <loc>https://gowtamienviroprojects.com/technologies</loc>
   </url>
-
   <url>
-    <loc>https://gowtamienviroprojects.com/projects.html</loc>
+    <loc>https://gowtamienviroprojects.com/projects</loc>
   </url>
-
   <url>
-    <loc>https://gowtamienviroprojects.com/contact.html</loc>
+    <loc>https://gowtamienviroprojects.com/contact</loc>
   </url>
-
 </urlset>
